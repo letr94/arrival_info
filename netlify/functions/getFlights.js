@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-exports.handler = async (event, context) => {
+export const handler = async (event, context) => {
   const { arr_iata, airline_iata, flight_iata, date } = event.queryStringParameters;
 
   try {
